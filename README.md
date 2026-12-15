@@ -70,3 +70,4 @@ python3 ../interface.py
 - source .venv/bin/activateで仮想環境venvに入る
 - python3 interface.pyで対話用プログラムを起動
   - コマンドがpython3なことに注意
+Bonsaiを使ったチャットボット演習用リポジトリです。s
